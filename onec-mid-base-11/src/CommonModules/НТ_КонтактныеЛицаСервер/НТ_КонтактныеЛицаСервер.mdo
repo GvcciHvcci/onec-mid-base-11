@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e9fa35a3-6ea7-4307-9dd4-5cfdc40b409e">
+  <name>НТ_КонтактныеЛицаСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Контактные лица сервер</value>
+  </synonym>
+  <server>true</server>
+</mdclass:CommonModule>
