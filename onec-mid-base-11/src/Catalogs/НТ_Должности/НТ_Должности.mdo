@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="81332962-242d-499c-b00c-07188dd143ad">
+  <producedTypes>
+    <objectType typeId="712a4aec-7c82-4dd5-9169-bdd29dd6683a" valueTypeId="a5c153eb-44d1-40a7-9d4a-aab5649c6da3"/>
+    <refType typeId="9d3bb27c-f618-476c-b390-a8a14f754a58" valueTypeId="28e616c0-895e-4389-93c4-dfd8b7f39db3"/>
+    <selectionType typeId="0ea7cb2a-a76a-4aed-a832-172d529e48d8" valueTypeId="14a57f3d-89bb-4faa-aee3-f3005721ba16"/>
+    <listType typeId="ed431149-372d-41e1-82e9-867cd6dce846" valueTypeId="65c3ed8b-d08b-4503-b3cd-6cc85fdc223e"/>
+    <managerType typeId="11725a31-c70b-482d-a0b5-93e3dab417c8" valueTypeId="b2807480-a2cd-41be-8512-3f10bbe41b09"/>
+  </producedTypes>
+  <name>НТ_Должности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Должности</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.НТ_Должности.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.НТ_Должности.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Должность</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Должности</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
