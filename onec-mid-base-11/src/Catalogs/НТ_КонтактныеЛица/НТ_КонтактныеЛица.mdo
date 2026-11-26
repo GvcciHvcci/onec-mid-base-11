@@ -156,10 +156,10 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="3db571fb-10e5-40e3-89da-6ef24f82209a">
-    <name>ДеййствуетНаОсновнании</name>
+    <name>ДействуетНаОсновнании</name>
     <synonym>
       <key>ru</key>
-      <value>Деййствует на основнании</value>
+      <value>Действует на основнании</value>
     </synonym>
     <type>
       <types>String</types>
